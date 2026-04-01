@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# MyPorttfolio
+This project is a Personal Portfolio Website created to showcase my skills, projects, and learning journey in web development. It includes sections like About Me, Skills, Projects, and Contact. The website is built using React and Nodejs with a clean and responsive design to present my work professionally.
+>>>>>>> d102dfc48444faf3c247d6de384334518fd1d1c4
